@@ -1,0 +1,8 @@
+*.dart linguist-detectable=true
+*.yaml linguist-detectable=true
+
+android/** linguist-detectable=false
+ios/** linguist-detectable=false
+linux/** linguist-detectable=false
+macos/** linguist-detectable=false
+windows/** linguist-detectable=false

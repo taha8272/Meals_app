@@ -1,16 +1,64 @@
-# expense_tracker
+# 💰 Expense Tracker App  
 
-A new Flutter project.
+A modern Flutter-based **personal finance management app** designed to simplify tracking expenses and monitoring spending habits. Built with clean architecture, modular design, and Firebase-ready integrations, this app demonstrates advanced mobile development practices while staying lightweight.  
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Features  
 
-A few resources to get you started if this is your first Flutter project:
+- 📊 **Expense Management** – Add, edit, and delete daily expenses.  
+- 🗂 **Categorization** – Organize transactions into categories (Food, Transport, Shopping, etc.).  
+- 📅 **Date-wise Tracking** – Filter expenses by day, week, or month.  
+- 📈 **Analytics Dashboard** – Visualize your spending habits with dynamic charts (Pie/Bar/Line).  
+- 🔍 **Search & Filter** – Quickly find past transactions.  
+- 💾 **Persistent Storage** – Data is stored locally, with optional Firebase integration for cloud sync.  
+- 🎨 **Beautiful UI/UX** – Responsive, animated interface built with Flutter’s Material 3 guidelines.  
+- 🌙 **Dark Mode Support** – Smoothly switch between light and dark themes.  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🏗 Tech Stack  
+
+- **Frontend:** Flutter (Dart)  
+- **State Management:** Provider (easily swappable with Riverpod/Bloc)  
+- **Local Database:** SQflite / Hive (modularized for replacement with Firebase Firestore)  
+- **Charts & Visuals:** fl_chart  
+- **Architecture:** MVVM + Repository Pattern  
+
+---
+
+## 🚀 Potential Extensions  
+
+This app is built to scale. Future-ready features include:  
+- 🔔 Smart budget alerts  
+- ☁️ Firebase Cloud Sync (multi-device support)  
+- 🧾 Receipt OCR (scan receipts & auto-log expenses)  
+- 🤖 AI-powered spending insights  
+
+---
+
+## 📸 Screenshots  
+
+> Add screenshots or GIFs of your app here:  
+- Dashboard View  
+- Add Expense Screen  
+- Analytics Chart  
+
+---
+
+## 🛠 Getting Started  
+
+1. **Clone the repository**  
+   ```bash
+   git clone https://github.com/your-username/expense_tracker.git
+   cd expense_tracker
+Install dependencies
+
+bash
+Copy code
+flutter pub get
+Run the app
+
+bash
+Copy code
+flutter run
